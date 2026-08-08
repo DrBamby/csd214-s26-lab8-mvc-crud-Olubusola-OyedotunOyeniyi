@@ -1,0 +1,4 @@
+app/Application.class
+app/repositories/PublicationEntityRepository.class
+app/controllers/PublicationController.class
+app/entities/PublicationEntity.class
